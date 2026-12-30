@@ -1,0 +1,11 @@
+*.apk
+*.obb
+*.zip
+*.tar
+*.tar.gz
+*.7z
+gamedata/
+data/
+*.bank
+*.so
+log.txt
